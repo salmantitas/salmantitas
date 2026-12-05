@@ -1,4 +1,18 @@
-## Hi there 👋
+## Hi, I'm a indie Game Developer specializing in Godot, and occasionally dabbling in Java
+
+I mostly made 2D games, of which a lot are platformers, but they all have their own things going on. Check out my projects below:
+
+### Sleeping Guardian
+A story-driven platformer with cinematic cutscenes, dialogues, challenging traversal and responsive combat.
+
+### Forsaken
+A metroidvania with 4 unique biomes, enemies and bosses and unlockable abilities.
+
+### Check It Out
+A point-and-click deduction game where you play as a cashier and balance between serving customers and identifying shoplifters.
+
+## Portfolio
+Itch.io: https://euhedral.itch.io/
 
 <!--
 **salmantitas/salmantitas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
