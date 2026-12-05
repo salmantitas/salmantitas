@@ -1,4 +1,4 @@
-## Hi, I'm a indie Game Developer specializing in Godot, and occasionally dabbling in Java
+## Hi, I'm an indie Game Developer specializing in Godot and occasionally dabbling in Java
 
 I mostly made 2D games, of which a lot are platformers, but they all have their own things going on. Check out my projects below:
 
